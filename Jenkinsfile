@@ -15,7 +15,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/kailash/jenkins-scripts.git'
+                git branch: 'main', url: 'https://github.com/rajdeepsharma1987/CICD-tf-aws.git'
             }
         }
         stage('Terraform init') {
